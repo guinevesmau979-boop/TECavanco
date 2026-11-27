@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TECavanço - IA para Estudos</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #080d1b;
+  color: white;
+}
+
+header {
+  background: #101a32;
+  padding: 22px;
+  text-align: center;
+  border-bottom: 2px solid #1677ff;
+}
+
+.logo {
+  color: #1685ff;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+header p {
+  color: #b8c7df;
+}
+
+main {
+  max-width: 750px;
+  margin: 35px auto;
+  padding: 20px;
+}
+
+h2 {
+  color: #3194ff;
+}
+
+.card {
+  background: #121e38;
+  padding: 22px;
+  border-radius: 14px;
+  margin: 18px 0;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  border-radius: 9px;
+  border: 1px solid #31517d;
+  background: #080d1b;
+  color: white;
+  font-size: 16px;
+}
+
+button {
+  background: #087cff;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  margin-top: 12px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #005ac2;
+}
+
+#resposta {
+  margin-top: 18px;
+  line-height: 1.6;
+  color: #d5e5ff;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #899bb9;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">TECavanço</div>
+  <p>Sua inteligência artificial para estudar!</p>
+</header>
+
+<main>
+
+  <h2>Bem-vindo à TECavanço!</h2>
+  <p>Aprenda mais, estude melhor e avance no seu futuro.</p>
+
+  <div class="card">
+    <h2>🤖 Assistente de Estudos</h2>
+    <p>Qual matéria você quer estudar?</p>
+
+    <input id="materia" placeholder="Ex: Matemática, História...">
+
+    <textarea id="pergunta" rows="4"
+    placeholder="Digite sua dúvida aqui..."></textarea>
+
+    <button onclick="estudar()">Enviar pergunta</button>
+
+    <div id="resposta"></div>
+  </div>
+
+  <div class="card">
+    <h2>📚 Resumos</h2>
+    <p>Prepare-se para suas provas com resumos.</p>
+  </div>
+
+  <div class="card">
+    <h2>📝 Simulados</h2>
+    <p>Pratique seus conhecimentos com exercícios.</p>
+  </div>
+
+  <div class="card">
+    <h2>⭐ TECavanço Premium</h2>
+    <p>Conheça futuramente os recursos exclusivos.</p>
+  </div>
+
+</main>
+
+<footer>
+  TECavanço © 2026 - Todos os direitos reservados.
+</footer>
+
+<script>
+function estudar() {
+  const materia = document.getElementById("materia").value;
+  const pergunta = document.getElementById("pergunta").value;
+
+  if (!materia || !pergunta) {
+    alert("Preencha a matéria e sua pergunta!");
+    return;
+  }
+
+  document.getElementById("resposta").innerHTML =
+    "Sua pergunta foi registrada! A conexão com a inteligência artificial será adicionada na próxima etapa.";
+}
+</script>
+
+</body>
+</html>
